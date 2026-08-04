@@ -1,0 +1,77 @@
+{
+    "tangles": [
+        {
+            "id": "1",
+            "name": "Yincut",
+            "image": "Yincut.png",
+            "description": "Grid-based pattern with a medium value"
+        },
+        {
+            "id": "2",
+            "name": "Knightsbridge",
+            "image": "Knightsbridge.png",
+            "description": "Grid-based pattern with a dark value"
+        },
+        {
+            "id": "3",
+            "name": "Flux",
+            "image": "Flux.png",
+            "description": "Botanical pattern with a light value"
+        },
+        {
+            "id": "4",
+            "name": "Fescu",
+            "image": "Fescu.png",
+            "description": "Botanical pattern with a dark value"
+        },
+        {
+            "id": "5",
+            "name": "Fassett",
+            "image": "Fassett.png",
+            "description": "Geometric pattern with a medium value"
+        },
+        {
+            "id": "6",
+            "name": "Huggins",
+            "image": "Huggins.png",
+            "description": "Botanical pattern with a light value"
+        },
+        {
+            "id": "7",
+            "name": "Hollibaugh",
+            "image": "Hollibaugh.png",
+            "description": "Geometric pattern with a dark value"
+        },
+        {
+            "id": "8",
+            "name": "Paradox",
+            "image": "Paradox.png",
+            "description": "Geometric centerpiece pattern with a light value"
+        },
+        {
+            "id": "9",
+            "name": "Festune",
+            "image": "Festune.png",
+            "description": "Botanical pattern with a dark value"
+        },
+        {
+            "id": "10",
+            "name": "Golven",
+            "image": "Golven.png",
+            "description": "Geometric with a light value"
+        },
+        {
+            "id": "11",
+            "name": "Nekton",
+            "image": "Nekton.png",
+            "description": "Geometric pattern with a medium value"
+        },
+        {
+            "id": "12",
+            "name": "Verdigogh",
+            "image": "Verdigogh.png",
+            "description": "Botanical pattern with a light value"
+        }
+
+    ]
+}

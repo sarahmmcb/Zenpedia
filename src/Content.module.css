@@ -1,0 +1,13 @@
+.content {
+    width: 80%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media(max-width: 768px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+}

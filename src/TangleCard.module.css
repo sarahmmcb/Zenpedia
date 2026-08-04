@@ -1,0 +1,20 @@
+.card {
+    margin: 0 auto 20px auto;
+    background-color: #fff;
+    border-radius: 30px;
+    padding: 20px;
+    width: 80%;
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    gap: 20px
+}
+
+.image {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.text > :first-child {
+    font-size: 1.1em;
+    font-weight: bold;
+}

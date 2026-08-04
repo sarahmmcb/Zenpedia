@@ -1,0 +1,11 @@
+.header {
+    padding: 20px 5%;
+    border-bottom: 4px solid var(--accent-color);
+    color: var(--accent-color);
+    margin-bottom: 50px;
+    font-size: 2.5em;
+    font-family: fantasy;
+    background-color: #fff;
+    top: 0;
+    position: sticky;
+}
