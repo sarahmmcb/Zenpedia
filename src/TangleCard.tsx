@@ -1,5 +1,6 @@
 import type { Tangle } from "./types/tangle";
 import styles from "./TangleCard.module.css";
+import Pill from "./shared/Pill";
 
 export interface TangleCardProps {
     key: string,
@@ -19,6 +20,9 @@ export default function TangleCard (props: TangleCardProps) {
                 <div className={styles.text}>
                     <div> {tangle.name} </div>
                     <p> {tangle.description} </p>
+                    <p>
+                        {tangle.tags.map(t => <Pill text={t} color={t} />)}
+                    </p>
                 </div>
             </div>
         </>

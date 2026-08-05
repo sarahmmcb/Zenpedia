@@ -4,73 +4,85 @@
             "id": "1",
             "name": "Yincut",
             "image": "Yincut.png",
-            "description": "Grid-based pattern with a medium value"
+            "description": "Grid-based pattern with a medium value",
+            "tags": ["grid-based", "medium"]
         },
         {
             "id": "2",
             "name": "Knightsbridge",
             "image": "Knightsbridge.png",
-            "description": "Grid-based pattern with a dark value"
+            "description": "Grid-based pattern with a dark value",
+            "tags": ["grid-based", "dark"]
         },
         {
             "id": "3",
             "name": "Flux",
             "image": "Flux.png",
-            "description": "Botanical pattern with a light value"
+            "description": "Botanical pattern with a light value",
+            "tags": ["botanical", "light"]
         },
         {
             "id": "4",
             "name": "Fescu",
             "image": "Fescu.png",
-            "description": "Botanical pattern with a dark value"
+            "description": "Botanical pattern with a dark value",
+            "tags": ["botanical", "dark"]
         },
         {
             "id": "5",
             "name": "Fassett",
             "image": "Fassett.png",
-            "description": "Geometric pattern with a medium value"
+            "description": "Geometric pattern with a medium value",
+            "tags": ["geometric", "medium"]
         },
         {
             "id": "6",
             "name": "Huggins",
             "image": "Huggins.png",
-            "description": "Botanical pattern with a light value"
+            "description": "Grid-based pattern with a light value",
+            "tags": ["grid-based", "light"]
         },
         {
             "id": "7",
             "name": "Hollibaugh",
             "image": "Hollibaugh.png",
-            "description": "Geometric pattern with a dark value"
+            "description": "Geometric pattern with a dark value",
+            "tags": ["geometric", "dark"]
         },
         {
             "id": "8",
             "name": "Paradox",
             "image": "Paradox.png",
-            "description": "Geometric centerpiece pattern with a light value"
+            "description": "Geometric centerpiece pattern with a light value",
+            "tags": ["geometric", "light"]
         },
         {
             "id": "9",
             "name": "Festune",
             "image": "Festune.png",
-            "description": "Botanical pattern with a dark value"
+            "description": "Botanical pattern with a dark value",
+            "tags": ["botanical", "dark"]
         },
         {
             "id": "10",
             "name": "Golven",
             "image": "Golven.png",
-            "description": "Geometric with a light value"
+            "description": "Geometric with a light value",
+            "tags": ["geometric", "light"]
         },
         {
             "id": "11",
             "name": "Nekton",
             "image": "Nekton.png",
-            "description": "Geometric pattern with a medium value"
+            "description": "Geometric pattern with a medium value",
+            "tags": ["geometric", "medium"]
         },
         {
             "id": "12",
             "name": "Verdigogh",
             "image": "Verdigogh.png",
-            "description": "Botanical pattern with a light value"
+            "description": "Botanical pattern with a light value",
+            "tags": ["botanical", "light"]
         }
 
     ]

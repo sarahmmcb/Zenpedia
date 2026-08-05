@@ -1,12 +1,87 @@
-.content {
+.wrapper {
     width: 80%;
     margin: auto;
+}
+
+.filterBar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdownSummary {
+    cursor: pointer;
+    list-style: none;
+    border: 1px solid #cdcdcd;
+    border-radius: 8px;
+    padding: 8px 12px;
+    background-color: #fff;
+}
+
+.dropdownSummary::-webkit-details-marker {
+    display: none;
+}
+
+.dropdownContent {
+    position: absolute;
+    right: 0;
+    margin-top: 8px;
+    min-width: 220px;
+    display: grid;
+    gap: 8px;
+    padding: 12px;
+    border: 1px solid #cdcdcd;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    z-index: 3;
+}
+
+.tagOption {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-transform: capitalize;
+}
+
+.clearButton {
+    margin-top: 4px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    padding: 6px 10px;
+    background-color: #f6f6f6;
+    cursor: pointer;
+}
+
+.clearButton:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.content {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
 }
 
 @media(max-width: 768px) {
+    .wrapper {
+        width: 92%;
+    }
+
+    .filterBar {
+        justify-content: flex-start;
+    }
+
+    .dropdownContent {
+        left: 0;
+        right: auto;
+    }
+
     .content {
         grid-template-columns: 1fr;
     }
