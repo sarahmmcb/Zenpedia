@@ -39,8 +39,8 @@
             "id": "6",
             "name": "Huggins",
             "image": "Huggins.png",
-            "description": "Botanical pattern with a light value",
-            "tags": ["botanical", "light"]
+            "description": "Grid-based pattern with a light value",
+            "tags": ["grid-based", "light"]
         },
         {
             "id": "7",
