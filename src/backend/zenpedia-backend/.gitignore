@@ -1,0 +1,8 @@
+.env
+.env.ps1
+
+/images
+/test_images
+/__pycache__
+/.venv
+/chroma_image_db
