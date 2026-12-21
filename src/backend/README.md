@@ -20,3 +20,17 @@ Install the dependencies with `uv add`:
 - chromadb
 - huggingface_hub
 - open_clip_torch
+
+## Run the server
+
+Run the server with
+
+```
+uv run fastapi dev
+```
+
+or
+
+```
+uvicorn server:app --reload
+```

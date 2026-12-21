@@ -5,7 +5,6 @@ from chromadb.utils.data_loaders import ImageLoader
 from result_transformer import transform_results
 
 def get_image_by_tag(tag: str, db_path="chroma_image_db", collection="image_embeddings", image_path="test_images"):
-    login(os.getenv('HF_TOKEN'))
     client = chromadb.PersistentClient("./" + db_path)
     ef = OpenCLIPEmbeddingFunction()
     image_loader = ImageLoader()
@@ -20,7 +19,6 @@ def get_image_by_tag(tag: str, db_path="chroma_image_db", collection="image_embe
     print(query_results)
 
 def get_image_by_query(query: str, db_path="chroma_image_db", collection="image_embeddings", image_path="test_images"):
-    login(os.getenv('HF_TOKEN'))
     client = chromadb.PersistentClient("./" + db_path)
     ef = OpenCLIPEmbeddingFunction()
     image_loader = ImageLoader()

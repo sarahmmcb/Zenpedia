@@ -8,7 +8,6 @@ from chromadb.api import CreateCollectionConfiguration
 from chromadb.api.collection_configuration import CreateHNSWConfiguration
 
 def load_images(db_path="chroma_image_db", collection="image_embeddings", image_path="test_images"):
-    login(os.getenv('HF_TOKEN'))
     client = chromadb.PersistentClient("./" + db_path)
     ef = OpenCLIPEmbeddingFunction()
     image_loader = ImageLoader()
@@ -47,7 +46,6 @@ def load_images(db_path="chroma_image_db", collection="image_embeddings", image_
         print("Success! Image embedding has been stored in ChromaDB.")
 
 def load_image(image_name: str, tags:list[str] = [], desc: str = '', db_path="chroma_image_db", collection="image_embeddings"):
-    login(os.getenv('HF_TOKEN'))
     client = chromadb.PersistentClient("./" + db_path)
     ef = OpenCLIPEmbeddingFunction()
     image_loader = ImageLoader()
