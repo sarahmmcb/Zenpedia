@@ -10,11 +10,11 @@ def transform_results(db_result):
         result = ImageResult(
             id=ids[i],
             embedding=None,
-            description=metadata['description'],
             tags=metadata['tags'],
             filepath=metadata['source'],
             filename=metadata['original_filename'],
-            distance=distances[i]
+            distance=distances[i],
+            time_added=metadata['time_added']
         )
 
         results.append(result)

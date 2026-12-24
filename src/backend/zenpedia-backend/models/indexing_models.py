@@ -1,3 +1,4 @@
+import json
 from pydantic import BaseModel
 from typing import List
 
@@ -8,6 +9,10 @@ class TagData(BaseModel):
     tag: str
     index: int
     confidence: float
+
+    def to_json(self):
+        '''Converts the instance of this class to a JSON string'''
+        return json.dumps(self, default=lambda o: o.__dict__, indent=4)
 
 
 class AnalysisResult(BaseModel):

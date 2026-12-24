@@ -7,9 +7,9 @@ class ImageResult(BaseModel):
     """
     id: int
     embedding: object
-    description: str
-    tags: list[str]
+    tags: str
     filepath: str
     filename: str
     distance: float
+    time_added: str
 

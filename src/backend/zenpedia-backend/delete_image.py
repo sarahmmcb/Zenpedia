@@ -1,7 +1,9 @@
 import chromadb
 import sys
-from application_config import Config
+from dotenv import load_dotenv
+from configuration.application_config import Config
 
+load_dotenv()
 config = Config()
 
 def delete_image(image_name: str, db_path=config.multimodal_repository_path, collection=config.multimodal_collection):
