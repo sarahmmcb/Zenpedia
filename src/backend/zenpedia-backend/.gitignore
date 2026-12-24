@@ -3,6 +3,7 @@
 
 /images
 /test_images
+/processed_images
 /__pycache__
 /.venv
 /chroma_image_db

@@ -1,5 +1,4 @@
-import chromadb, os, sys
-from huggingface_hub import login
+import chromadb, sys
 from chromadb.utils.embedding_functions import OpenCLIPEmbeddingFunction
 from chromadb.utils.data_loaders import ImageLoader
 from result_transformer import transform_results
@@ -32,7 +31,7 @@ def get_image_by_query(query: str, db_path="chroma_image_db", collection="image_
     transformed_results = transform_results(query_results)
 
     for result in transformed_results:
-        print(result.filename + ", " + str(result.distance))
+        print(str(result.id) + ", " + result.filename + ", " + str(result.distance))
 
     return transformed_results
 

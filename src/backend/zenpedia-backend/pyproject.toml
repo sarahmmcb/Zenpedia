@@ -3,9 +3,11 @@ name = "zenpedia-backend"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
+    "aiofiles>=25.1.0",
     "chromadb>=1.5.9",
     "fastapi[standard]>=0.168.3",
     "huggingface-hub>=2.8.0",
+    "ollama>=0.6.5",
     "open-clip-torch>=4.3.0",
 ]
 

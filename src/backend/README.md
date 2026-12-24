@@ -20,6 +20,8 @@ Install the dependencies with `uv add`:
 - chromadb
 - huggingface_hub
 - open_clip_torch
+- ollama
+- aiofiles
 
 ## Run the server
 

@@ -1,4 +1,4 @@
-from models import ImageResult
+from models.api_models import ImageResult
 
 def transform_results(db_result):
     results = []
@@ -8,13 +8,13 @@ def transform_results(db_result):
     for i in range(0, len(ids)):
         metadata = metadatas[i]
         result = ImageResult(
-            ids[i],
-            None,
-            metadata['description'],
-            metadata['tags'],
-            metadata['source'],
-            metadata['original_filename'],
-            distances[i]
+            id=ids[i],
+            embedding=None,
+            description=metadata['description'],
+            tags=metadata['tags'],
+            filepath=metadata['source'],
+            filename=metadata['original_filename'],
+            distance=distances[i]
         )
 
         results.append(result)
