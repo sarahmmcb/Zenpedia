@@ -1,6 +1,5 @@
 import json
 from pydantic import BaseModel
-from typing import List
 
 class TagData(BaseModel):
     """
@@ -10,13 +9,20 @@ class TagData(BaseModel):
     index: int
     confidence: float
 
-    def to_json(self):
+    def to_json_string(self):
         '''Converts the instance of this class to a JSON string'''
-        return json.dumps(self, default=lambda o: o.__dict__, indent=4)
+        return self.model_dump_json(indent=4)
 
 
 class AnalysisResult(BaseModel):
     """
     Represents the tags assigned to an image when being analyzed by the vision model
     """
-    tags: List[TagData]
+    tags: list[TagData]
+
+class ImageMetaData(BaseModel):
+    filepath: str
+    filename: str
+    tags: str # serialized json list
+    date_added: str
+    web_url: str

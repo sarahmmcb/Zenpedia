@@ -23,7 +23,7 @@ value_tags = {
 
     'light': {
         'index': 3
-        'description': 'Use when pattern has a lot of white areas, spaced out lines, and no colored in black-areas'
+        'description': 'Use when pattern has a lot of white areas, spaced out lines, and no or few colored in black-areas'
     }
 }
 
@@ -39,9 +39,9 @@ type_tags: {
         'description': 'Use when pattern clearly conforms to a regular grid structure'
     },
 
-    'border': {
+    'ribbon': {
         'index': 6,
-        'description': 'Use when pattern appears as though it could be used as a border around another pattern'
+        'description': 'Use when pattern conforms to a ribbon-like shape'
     },
 
     'filler': {
@@ -59,15 +59,70 @@ type_tags: {
         'description': 'Use when pattern has a lot of straight lines and angles'
     },
 
-    'geometric': {
+    'architectural': {
         'index': 10,
-        'description': 'Use when pattern has a lot of geometric shapes'
+        'description': 'Use when pattern looks sculpted, chiseled, or something like on a building facade'
     },
 
     'curvy': {
         'index: 11',
         'description': 'Use when pattern has a swirl or serpentine structure'
-    }
+    },
+
+    'squares': {
+        'index: 12',
+        'description': 'Use when pattern has squares'
+    },
+
+    'triangles': {
+        'index: 13',
+        'description': 'Use when pattern has triangles'
+    },
+
+    'circles': {
+        'index: 14',
+        'description': 'Use when pattern has circles'
+    },
+
+    'polygons': {
+        'index: 15',
+        'description': 'Use when pattern has polygons of 5 sides or more'
+    },
+
+    'rice-shaped': {
+        'index: 16',
+        'description': 'Use when pattern has elements shaped like grains of rice'
+    },
+
+    'radial': {
+        'index: 17',
+        'description': 'Use when pattern structure is circular or radiates out from a center point'
+    },
+
+    'hearts': {
+        'index: 18',
+        'description': 'Use when pattern has heart shapes'
+    },
+
+    'diamonds': {
+        'index: 19',
+        'description': 'Use when pattern has diamonds'
+    },
+
+    'free-form': {
+        'index: 20',
+        'description': 'Use when pattern has no particular structure'
+    },
+
+    'ogee': {
+        'index: 21',
+        'description': 'Use when pattern has ogee curves'
+    },
+
+    'scales': {
+        'index: 22',
+        'description': 'Use when pattern has fish-scale like shapes'
+    },
 }
 ```
 

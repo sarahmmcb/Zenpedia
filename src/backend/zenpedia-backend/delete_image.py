@@ -10,7 +10,7 @@ def delete_image(image_name: str, db_path=config.multimodal_repository_path, col
     client = chromadb.PersistentClient("./" + db_path)
     collection = client.get_collection(name=collection)
     collection.delete(
-        where={"original_filename": image_name}
+        where={"filename": image_name}
     )
 
 if __name__ == "__main__":

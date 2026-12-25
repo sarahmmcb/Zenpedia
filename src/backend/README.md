@@ -36,3 +36,7 @@ or
 ```
 uvicorn server:app --reload
 ```
+
+## View Swagger
+
+Go to `localhost:8000/docs`

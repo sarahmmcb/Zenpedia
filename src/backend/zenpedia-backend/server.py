@@ -1,13 +1,13 @@
 from fastapi import FastAPI
-from image_query import get_image_by_query
+from repository.image_query import get_images_semantic_search
+from models.api_models import SemanticSearchRequest
 
 # Create FastAPI instance
 app = FastAPI()
 
-# A simple GET endpoint
-@app.get("/image_query")
-def get_images_by_query(query: str):
-    return get_image_by_query(query)
+@app.post("/image_semantic")
+def get_images_semantic(request: SemanticSearchRequest):
+    return get_images_semantic_search(request)
 
 # A simple POST endpoint
 @app.post("/greet_user")

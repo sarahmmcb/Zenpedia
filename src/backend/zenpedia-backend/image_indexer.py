@@ -1,6 +1,5 @@
 import glob, os
 
-from typing import List
 from dotenv import load_dotenv
 from tags import tags
 from configuration.application_config import Config
@@ -47,7 +46,7 @@ def print_available_tags():
         print(f"{key}: {tags[key]}")
 
 
-def print_assigned_tags(assigned_tags: List[TagData], filename: str):
+def print_assigned_tags(assigned_tags: list[TagData], filename: str):
     print(f"\nCurrently assigned tags for {filename}: \n")
 
     if (len(assigned_tags)==0):
@@ -59,7 +58,7 @@ def print_assigned_tags(assigned_tags: List[TagData], filename: str):
 
 def main():
     for item in glob.iglob(f'{config.image_dir}/*'):
-        if (item.endswith('.png')):
+        if (item.endswith('.png') or item.endswith('.jpg')):
             print(f'\nProcessing image: {item}')
             filename = os.path.basename(item)
 
@@ -84,8 +83,9 @@ def main():
                 else:
                     print("Invalid input detected, please try again")
 
+            web_url = input("\nEnter external web url for the image (optional): ")
             if (not skip_image):
-                load_image("..\\" + item, result.tags)
+                load_image(item, result.tags, web_url)
                 skip_image = False
             
 
