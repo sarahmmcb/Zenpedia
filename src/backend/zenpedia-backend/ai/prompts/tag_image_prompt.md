@@ -59,9 +59,9 @@ type_tags: {
         'description': 'Use when pattern has a lot of straight lines and angles'
     },
 
-    'architectural': {
+    'scultped': {
         'index': 10,
-        'description': 'Use when pattern looks sculpted, chiseled, or something like on a building facade'
+        'description': 'Use when pattern looks sculpted or chiseled'
     },
 
     'curvy': {

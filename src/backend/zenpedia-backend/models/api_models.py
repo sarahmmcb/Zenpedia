@@ -10,7 +10,6 @@ class ImageResult(BaseModel):
     embedding: object
     tags: list[TagData]
     filepath: str
-    filename: str
     distance: float
     date_added: str
     web_url: str

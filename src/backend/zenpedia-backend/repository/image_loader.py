@@ -33,28 +33,18 @@ collection = client.get_or_create_collection(
 def load_image(filepath: str, tags: list[TagData] = [], web_url: str = ""):
     print(f"Saving image at {filepath}")
 
-    cur_path = os.path.dirname(__file__)
-
+    #cur_path = os.path.dirname(__file__)
     #new_path = os.path.relpath(filepath, cur_path)
 
     serialized_tags = [x.to_json_string() for x in tags]
 
-    ids = [str(hash(filepath))] # Unique ID based on the file path
-    # image_metadata = ImageMetaData(
-    #     filepath=filepath,
-    #     filename=os.path.basename(filepath),
-    #     tags=json.dumps(serialized_tags),
-    #     date_added=str(datetime.now(timezone.utc).timestamp()),
-    #     web_url=web_url
-    # ) 
-    # metadatas = [image_metadata]
+    ids = [os.path.basename(filepath)] # filenames will all be unique
 
     print("\n-- Storing in ChromaDB --")
     collection.add(
         uris=[filepath], 
         metadatas=[{
             "filepath": filepath,
-            "filename": os.path.basename(filepath),
             "tags": json.dumps(serialized_tags),
             "date_added": str(datetime.now(timezone.utc).timestamp()),
             "web_url": web_url

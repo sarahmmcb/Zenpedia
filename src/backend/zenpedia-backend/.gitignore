@@ -6,5 +6,6 @@
 /processed_images
 /.venv
 /chroma_image_db
+/chroma_db_path
 
 **/__pycache__

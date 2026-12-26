@@ -13,7 +13,6 @@ def transform_results(db_result):
             embedding=None,
             tags=_convert_to_tag_data(metadata['tags']),
             filepath=metadata['filepath'],
-            filename=metadata['filename'],
             distance=distances[i],
             date_added=metadata['date_added'],
             web_url=metadata['web_url']
