@@ -11,7 +11,8 @@ def transform_results(db_result):
         result = ImageResult(
             id=ids[i],
             embedding=None,
-            tags=_convert_to_tag_data(metadata['tags']),
+            tags=metadata['tags'],
+            tag_data=_convert_to_tag_data(metadata['tag_data']),
             filepath=metadata['filepath'],
             distance=distances[i],
             date_added=metadata['date_added'],

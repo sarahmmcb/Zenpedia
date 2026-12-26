@@ -23,6 +23,7 @@ class AnalysisResult(BaseModel):
 class ImageMetaData(BaseModel):
     filepath: str
     filename: str
-    tags: str # serialized json list
+    tags: str # serialized json list of strings
+    tag_data: str # serialized json list
     date_added: str
     web_url: str

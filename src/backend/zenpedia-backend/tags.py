@@ -8,7 +8,7 @@ tags = {
     7: "filler",
     8: "centerpiece",
     9: "angular",
-    10: "scultped",
+    10: "sculpted",
     11: "curvy",
     12: "squares",
     13: "triangles",

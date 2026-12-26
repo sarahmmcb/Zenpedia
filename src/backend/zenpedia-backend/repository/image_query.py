@@ -54,7 +54,7 @@ def get_images_semantic_search(request: SemanticSearchRequest):
     transformed_results = transform_results(query_results)
 
     for result in transformed_results:
-        print(str(result.id) + ", " + result.filename + ", " + str(result.distance))
+        print(str(result.id) + ", " + str(result.distance))
 
     return transformed_results
 

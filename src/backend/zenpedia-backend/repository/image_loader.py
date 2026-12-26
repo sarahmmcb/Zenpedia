@@ -37,6 +37,7 @@ def load_image(filepath: str, tags: list[TagData] = [], web_url: str = ""):
     #new_path = os.path.relpath(filepath, cur_path)
 
     serialized_tags = [x.to_json_string() for x in tags]
+    tag_names = [x.tag for x in tags]
 
     ids = [os.path.basename(filepath)] # filenames will all be unique
 
@@ -45,7 +46,8 @@ def load_image(filepath: str, tags: list[TagData] = [], web_url: str = ""):
         uris=[filepath], 
         metadatas=[{
             "filepath": filepath,
-            "tags": json.dumps(serialized_tags),
+            "tags": tag_names,
+            "tag_data": json.dumps(serialized_tags),
             "date_added": str(datetime.now(timezone.utc).timestamp()),
             "web_url": web_url
         }], 
