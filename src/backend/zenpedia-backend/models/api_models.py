@@ -16,5 +16,8 @@ class ImageResult(BaseModel):
     web_url: str
 
 class SemanticSearchRequest(BaseModel):
-    query: str
-    tags: list[str]
+    query: str = None
+    tags: list[str] = []
+
+class TagSearchRequest(BaseModel):
+    tags: list[str] = []

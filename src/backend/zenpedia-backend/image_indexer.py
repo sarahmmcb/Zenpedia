@@ -1,4 +1,4 @@
-import glob, os
+import glob, os, shutil
 
 from dotenv import load_dotenv
 from tags import tags
@@ -66,8 +66,9 @@ def main():
             print_assigned_tags(result.tags, filename)
             skip_image = False
 
-            while(True):
-                choice = input("\nWould you like to add tags (A), remove tags (R), skip image (S), or submit (B)?: ").strip().lower()
+            while(True or len(result.tags) == 0):
+                print("\n* You must add at least one tag *")
+                choice = input("Would you like to add tags (A), remove tags (R), skip image (S), or submit (B)?: ").strip().lower()
 
                 if choice == 'r':
                     result = remove_tags(result)
@@ -76,16 +77,19 @@ def main():
                     add_tags(result)
                     print_assigned_tags(result.tags, filename)
                 elif choice == 'b':
-                    break
+                    if (len(result.tags) > 0):
+                        break
                 elif choice == 's':
                     skip_image = True
                     break
                 else:
                     print("Invalid input detected, please try again")
 
-            web_url = input("\nEnter external web url for the image (optional): ")
             if (not skip_image):
+                web_url = input("\nEnter external web url for the image (optional): ")
                 load_image(item, result.tags, web_url)
+                dest = shutil.move(item, config.processed_image_dir)
+                print(f"-- Image moved to {dest} directory --")
                 skip_image = False
             
 

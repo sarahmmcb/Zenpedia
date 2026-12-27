@@ -1,3 +1,6 @@
+"""
+For running from command line
+"""
 import sys
 from repository.image_query import get_images_semantic
 

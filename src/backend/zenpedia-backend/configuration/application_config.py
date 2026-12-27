@@ -9,6 +9,7 @@ class Config(BaseSettings):
     llm_model: str
     environment: str
     image_dir: str
+    processed_image_dir: str
     multimodal_repository_path: str
     multimodal_collection: str
 
